@@ -1,5 +1,3 @@
-# Telescope Magic Picker
-
 This document describes the custom `magic` picker implemented in
 `fnl/mods/tools/telescope.fnl`.
 
