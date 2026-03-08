@@ -1,0 +1,2 @@
+Notes
+- [[Telescope-magic-picker]]
