@@ -5,7 +5,9 @@ This document describes the custom `magic` picker implemented in
 
 - Normal mode:
   - `<C-f>` -> full-height magic picker (`themed_magic`)
-  - `F` -> smaller magic picker (`small_themed_magic`)
+  - `F` -> magic picker with count-based height
+    - default `F` = 40%
+    - `3F` = 30%, `7F` = 70%, `9F` = 90%
 - Grep shortcuts:
   - `fs` (normal) -> grep current word
   - `fs` (visual) -> grep selected text
@@ -26,11 +28,11 @@ change context without closing it.
 
 Prompt title is updated live:
 
-`<mode> [d:<depth>] <cwd>`
+`<mode> [d:<depth>] [h:<on|off>] <cwd>`
 
 Example:
 
-`find [d:4] $HOME/projects/myrepo`
+`find [d:4] [h:off] $HOME/projects/myrepo`
 
 ## In-Picker Controls
 
